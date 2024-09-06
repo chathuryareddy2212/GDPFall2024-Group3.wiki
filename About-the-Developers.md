@@ -43,7 +43,7 @@ I’m proficient in Microsoft Excel, which adds to my technical skills. Beyond m
 My proficiency in Python and C is rather high. I have finished my Undergraduate computer application course from The New Generation Computers, earning a Python programming certificate on Udemy. A little grasp of the Java language. Additionally, SQL (Intermediate Level) piques my curiosity and has improved my understanding.\
 **Areas of improvement:**
 Java (Advanced level) is the language with which I am least comfortable because there is a lot to learn and comprehend as we go deeper. I was not familiar with the topics of data structures in the C language.\
-**Areas of interest: **
+**Areas of interest:**
 Obtaining the SQL (Advance Level) certification is something I'm interested in doing to expand my expertise. Learn more about data structures.\
-**External experience and skills: **
+**External experience and skills:**
 I have had a significant impact on my career due to my experience and Excel skills. Having studied Python for two years, I am also adept in it.\
