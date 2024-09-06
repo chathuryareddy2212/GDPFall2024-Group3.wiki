@@ -16,4 +16,14 @@ I am least comfortable with machine learning since, there is a lot to learn and 
 **Areas of interest:**
  I would like to further my experience, hence I'm interested in getting the C++ certification. Study up on data structures.\
 **External experience and talents:**
-My experience and Excel skills have greatly aided me in my profession .I also have two years of Python study under my belt.
+My experience and Excel skills have greatly aided me in my profession .I also have two years of Python study under my belt.\
+
+**Member name:** Sri Nihitha Mandadi \
+**Strengths :** 
+I have strong strengths in courses like Database Management (DB), Java Programming, and Web Applications, where I've excelled. These courses have given me a solid understanding of SQL and web application development, and I've also become proficient in using Microsoft Excel. These skills have equipped me to handle technical challenges effectively.\
+**Areas of improvement:**
+I feel least comfortable with Android and iOS development, but I’m actively working on improving in these areas. I’m currently involved in a project focused on developing a financial app, which I believe will help me enhance my skills in both Android and iOS platforms.\
+**Areas of interest:**
+ My main areas of interest are SQL, iOS development, and web applications. I'm particularly drawn to working with databases, exploring the potential of iOS apps, and creating dynamic web applications. These areas not only align with my strengths but also keep me motivated to learn and grow in the field.\
+**External experience and skills :** 
+I’m proficient in Microsoft Excel, which adds to my technical skills. Beyond my coursework, I’ve gained knowledge in SQL and web apps, helping me apply what I’ve learned in practical ways and making me more versatile in handling different tasks and projects.\
