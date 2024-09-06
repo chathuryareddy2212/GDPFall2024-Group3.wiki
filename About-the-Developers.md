@@ -1,3 +1,13 @@
+**Member name:** Chathurya Reddy Aenugu\
+**Strengths:**
+I have a strong foundation in several technical areas, having completed courses in Advanced topics in Database systems (ADB), Java, and C. My experience in Java is advanced, and I have also completed a comprehensive full-stack development course, which spanned six months and provided me with a deep understanding of various technologies.\
+**Areas of improvement:**
+While I am confident in my skills in these areas, I recognize that I need to improve my proficiency in Android development, which is an area I am actively working on.\
+**Areas of interest:**
+My areas of interest include SQL, web applications, and Android projects. I am particularly passionate about these fields and am eager to continue developing my expertise in them.\
+**External experience and skills:**
+Additionally, my external experience includes advanced Java and the completion of a full-stack course, which has equipped me with the necessary skills to tackle complex projects in web and mobile development.
+
 **Member name:** Dinesh Bali \
 **Strengths:** 
 Full stack developer with experience in developing web and mobile applications using various tech stacks, including Golang (Echo), Spring Boot (Java), and Node.js. Skilled in frontend technologies like React and Redux. Proficient in cloud services, particularly AWS. \
