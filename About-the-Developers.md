@@ -26,4 +26,4 @@ I feel least comfortable with Android and iOS development, but I’m actively wo
 **Areas of interest:**
  My main areas of interest are SQL, iOS development, and web applications. I'm particularly drawn to working with databases, exploring the potential of iOS apps, and creating dynamic web applications. These areas not only align with my strengths but also keep me motivated to learn and grow in the field.\
 **External experience and skills :** 
-I’m proficient in Microsoft Excel, which adds to my technical skills. Beyond my coursework, I’ve gained knowledge in SQL and web apps, helping me apply what I’ve learned in practical ways and making me more versatile in handling different tasks and projects.\
+I’m proficient in Microsoft Excel, which adds to my technical skills. Beyond my coursework, I’ve gained knowledge in SQL and web apps, helping me apply what I’ve learned in practical ways and making me more versatile in handling different tasks and projects.
