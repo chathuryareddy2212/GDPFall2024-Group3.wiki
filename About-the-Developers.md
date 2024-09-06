@@ -27,3 +27,13 @@ I feel least comfortable with Android and iOS development, but I’m actively wo
  My main areas of interest are SQL, iOS development, and web applications. I'm particularly drawn to working with databases, exploring the potential of iOS apps, and creating dynamic web applications. These areas not only align with my strengths but also keep me motivated to learn and grow in the field.\
 **External experience and skills :** 
 I’m proficient in Microsoft Excel, which adds to my technical skills. Beyond my coursework, I’ve gained knowledge in SQL and web apps, helping me apply what I’ve learned in practical ways and making me more versatile in handling different tasks and projects.
+
+**Member name:** Kalyan Chakravarthy Jogula \
+**Strengths:** 
+My proficiency in Python and C is rather high. I have finished my Undergraduate computer application course from The New Generation Computers, earning a Python programming certificate on Udemy. A little grasp of the Java language. Additionally, SQL (Intermediate Level) piques my curiosity and has improved my understanding.\
+**Areas of improvement:**
+Java (Advanced level) is the language with which I am least comfortable because there is a lot to learn and comprehend as we go deeper. I was not familiar with the topics of data structures in the C language.\
+**Areas of interest: **
+Obtaining the SQL (Advance Level) certification is something I'm interested in doing to expand my expertise. Learn more about data structures.\
+**External experience and skills: **
+I have had a significant impact on my career due to my experience and Excel skills. Having studied Python for two years, I am also adept in it.\
