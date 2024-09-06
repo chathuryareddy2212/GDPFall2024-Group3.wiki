@@ -10,10 +10,10 @@ Experienced in managing and scaling databases on a large scale.
 
 **Member name:** Anil Kumar Meda \
 **Strengths :**
-I'm fairly proficient in both Java and C++. I received a Java programming certificate on Udemy after completing my undergraduate computer application course at The New Generation Computers. a limited understanding of Java .Furthermore, Machine Learning has increased my comprehension and piqued my curiosity.
+I'm fairly proficient in both Java and C++. I received a Java programming certificate on Udemy after completing my undergraduate computer application course at The New Generation Computers. a limited understanding of Java .Furthermore, Machine Learning has increased my comprehension and piqued my curiosity.\
 **Areas of improvement:** 
-I am least comfortable with machine learning since, there is a lot to learn and understand .The concepts of C language data structures were new to me.
+I am least comfortable with machine learning since, there is a lot to learn and understand .The concepts of C language data structures were new to me.\
 **Areas of interest:**
- I would like to further my experience, hence I'm interested in getting the C++ certification. Study up on data structures.
+ I would like to further my experience, hence I'm interested in getting the C++ certification. Study up on data structures.\
 **External experience and talents:**
 My experience and Excel skills have greatly aided me in my profession .I also have two years of Python study under my belt.
