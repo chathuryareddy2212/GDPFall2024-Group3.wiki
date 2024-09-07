@@ -41,4 +41,4 @@ Location: classroom \
 **Next Meeting**: \
 **Date**: 9/13/2024 \
 **Time**: 09:30 am \
-**Location**: classroom \
+**Location**: classroom 
