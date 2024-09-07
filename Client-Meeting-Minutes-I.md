@@ -1,4 +1,4 @@
-                             **CLIENT MEETING MINUTES -1**
+                             **CLIENT MEETING MINUTES -1** \
 TEAM - 3 \
 Bearcat Finance App - Meeting Minutes \
 Date: 9/3/2024 \
