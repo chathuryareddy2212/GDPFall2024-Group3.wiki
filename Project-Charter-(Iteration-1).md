@@ -1,4 +1,4 @@
-                               **Project Charter (Iteration 1)** \
+                               **Project Charter (Iteration 1)** 
 \
 •	**Brief summary of the problem** : \
 Bearcat Finance app users face challenges in managing personal finances due to a lack of a comprehensive and user-friendly financial management tool. \
@@ -14,4 +14,4 @@ Creating an app that streamlines budget tracking, expense management, and financ
 •	Data visualization (charts, summaries). \
 •	Secure user authentication and data protection. \
 •	Integration with bank accounts for real-time updates. \
-
+\
