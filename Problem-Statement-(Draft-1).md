@@ -1,5 +1,5 @@
-                                                       **Problem Statement -1**
-\
+**Problem Statement -1**
+
 **Challenge:** \
 Bearcat Finance app users face challenges in managing personal finances due to a lack of a comprehensive and user-friendly financial management tool.
 
