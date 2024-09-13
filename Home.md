@@ -10,4 +10,5 @@ Welcome to the GDPFall2024-Group3 wiki!
 [About the Developers](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/About-the-Developers) \
 [Client Meeting Minutes](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Client-Meeting-Minutes-I) \
 [Problem Statement](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Problem-Statement-(Draft-1)) \
-[Project Charter](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Project-Charter-(Iteration-1))
+[Project Charter](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Project-Charter-(Iteration-1))\
+[Client Meeting Minutes 2](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Client-Meeting-Minutes-2)
