@@ -1,4 +1,4 @@
-**Bearcat Finance App - Meeting Minutes**\
+**Bearcat Finance App - Meeting Minutes-2**\
 **Date**: 9/13/2024\
 **Time**: 09:20 am\
 **Location**: Classroom
