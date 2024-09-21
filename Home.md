@@ -12,4 +12,5 @@
 [Problem Statement](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Problem-Statement-(Draft-1)) \
 [Project Charter](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Project-Charter-(Iteration-1))\
 [Client Meeting Minutes 2](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Client-Meeting-Minutes-2)\
-[Functions Required For Bearcat Finance App](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Functional-Requirements-List-(Iteration-1))
+[Functions Required For Bearcat Finance App](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Functional-Requirements-List-(Iteration-1))\
+[List of Proposed Prototypes](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/List-of-Proposed-Prototypes)
