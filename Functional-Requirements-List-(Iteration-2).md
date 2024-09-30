@@ -1,7 +1,8 @@
 # The system SHALL:
 ## 1. Budget Creation and tracking
 The system SHALL allow users to set a budget via `set_budget()`.\
-The system SHALL send notifications if the budget is exceeded via `notify_budget_exceed()`.
+The system SHALL send notifications if the budget is exceeded via `notify_budget_exceed()`.\
+The system SHALL track actual spending against the user’s set budget via `track_budget()`.
 ## 2. Expense Tracking and categorization
 The system SHALL track user expenses via `track_expenses()`.\
 The system SHALL categorize expenses based on user input via `categorize_expenses()`.
@@ -12,7 +13,9 @@ The system SHALL display a summary of savings goal progress on the dashboard via
 ## 4. Financial Analytics and Reporting
 The system SHALL generate monthly spending and income reports via `generate_monthly_report()`.\
 The system SHALL predict future cash flow based on historical data via `predict_cash_flow()`.\
-The system SHALL provide financial analytics based on user data via `provide_analytics()`.
+The system SHALL provide financial analytics based on user data via `provide_analytics()`.\
+The system SHALL calculate the user’s net worth via `get_net_worth()`.
+
 ## 5. Secure integration with bank APIs for transaction import.
 The system SHALL connect to a bank API via `connect_to_bank()` using OAuth or API keys.\
 The system SHALL securely integrate with bank APIs to import transactions via `integrate_bank_API()`.\
@@ -23,6 +26,7 @@ The system SHALL provide real-time synchronization of financial data across devi
 The system SHALL update expense tracking, budgets, and savings goals on all connected devices via `real_time_data_updates()`.
 ## 7. Dashboard with Financial Summary
 The system SHALL display a financial summary on the dashboard via `display_financial_summary()`.\
+The system SHALL ensure that the financial summary is updated in real-time via `real_time_summary_updates()`.\
 The system SHALL show key financial metrics such as total income, total expenses, and remaining budget on the dashboard via `display_key_metrics()`.
 ## 8. Interactive Charts for Expense Categories
 The system SHALL provide interactive charts that visually represent spending across various expense categories via `generate_expense_charts()`.\
@@ -37,9 +41,12 @@ The system SHALL allow users to modify, delete, or create budgets through the in
 ## 11. High Availability and Data Updates
 The system SHALL support high availability for real-time financial data updates via `real_time_updates()`.\
 The system SHALL replicate data across multiple servers to ensure high availability via `data_replication()`.\
+The system SHALL ensure minimal downtime for high availability via `ensure_high_availability()`.\
+The system SHALL minimize downtime and service interruptions via `minimize_downtime()`.\
 The system SHALL notify users in the event of downtime or service interruptions via `downtime_notification()`.
 ## 12. Multi-Factor Authentication for Account Security
 The system SHALL implement multi-factor authentication for user accounts via `multi_factor_auth()` to enhance security.\
+The system SHALL require multi-factor authentication for sensitive account actions via `require_mfa_for_sensitive_actions()`.\
 The system SHALL allow users to configure authentication factors via `configure_authentication_factors()`.
 ## 13. Encryption of Financial Data at Rest and in Transit
 The system SHALL encrypt financial data at rest via `encrypt_data_at_rest()`.\
@@ -53,23 +60,10 @@ The system SHALL update user financial data in the relational database via `upda
 The system SHALL delete user financial data from the relational database via `delete_financial_data()`.
 ## 15. Security and Privacy
 The system SHALL support two-factor authentication via `two_factor_authentication()`.\
-The system SHALL delete all user data upon request via `delete_user_data()`.
+The system SHALL delete all user data upon request via `delete_user_data()`.\
+The system SHALL encrypt sensitive data, such as account numbers and credentials, before storing it via `encrypt_sensitive_data()`.\
+The system SHALL back up user data regularly via `data_backup()`.
 
-# The system MUST:
-## 1.Budget Creation and tracking
-The system MUST track actual spending against the user’s set budget via `track_budget()`.
-## 2.Financial Analytics and Reporting
-The system MUST calculate the user’s net worth via `get_net_worth()`.
-## 3.Dashboard with Financial Summary
-The system MUST ensure that the financial summary is updated in real-time via `real_time_summary_updates()`.
-## 4.High Availability and Data Updates
-The system MUST ensure minimal downtime for high availability via `ensure_high_availability()`.\
-The system MUST minimize downtime and service interruptions via `minimize_downtime()`.
-## 5.Multi-Factor Authentication for Account Security
-The system MUST require multi-factor authentication for sensitive account actions via `require_mfa_for_sensitive_actions()`.
-## 6.Security and Privacy
-The system MUST encrypt sensitive data, such as account numbers and credentials, before storing it via `encrypt_sensitive_data()`.\
-The system MUST back up user data regularly via `data_backup()`.
 
 # The system SHOULD:
 ## 1.Savings Goals with progress tracking
