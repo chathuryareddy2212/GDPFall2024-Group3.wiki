@@ -1,4 +1,4 @@
-1))Welcome to the GDPFall2024-Group3 wiki!
+Welcome to the GDPFall2024-Group3 wiki!
 
 * Team members are : 
 * Chathurya Reddy Aenugu
