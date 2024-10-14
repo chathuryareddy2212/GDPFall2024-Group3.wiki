@@ -131,3 +131,7 @@ If the app introduces more complex features in the future, such as shared budget
 
 ## 6. Database Choice:
 **MySQL**: A popular choice for web applications, offering good performance and scalability.
+
+## ER-Diagram
+<img width="716" alt="er-diagram" src="https://github.com/user-attachments/assets/570d82d6-6794-400d-81be-c99f0abe2f59">
+
