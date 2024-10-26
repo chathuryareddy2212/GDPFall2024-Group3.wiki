@@ -135,4 +135,5 @@ If the app introduces more complex features in the future, such as shared budget
 **MySQL**: A popular choice for web applications, offering good performance and scalability.
 ---
 ## ER-Diagram
-![Blank diagram (2)](https://github.com/user-attachments/assets/6cd92133-5216-477f-914c-bd428931664b)
+![BearcatFinanceAppERDiagram](https://github.com/user-attachments/assets/131e412a-0228-439c-9467-8f970bccbd27)
+
