@@ -137,3 +137,7 @@ If the app introduces more complex features in the future, such as shared budget
 ## ER-Diagram
 ![BearcatFinanceAppERDiagram](https://github.com/user-attachments/assets/131e412a-0228-439c-9467-8f970bccbd27)
 
+## ER-Diagram including Bank Schema
+
+![BearcatFinanceAppERDiagram (2)](https://github.com/user-attachments/assets/fa93ea87-16d7-457d-958b-f6743ea2ea07)
+
