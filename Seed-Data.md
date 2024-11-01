@@ -104,3 +104,17 @@ INSERT INTO FinancialReports (ReportID, UserID, GeneratedDate, ReportType, DataS
 INSERT INTO Category (CategoryID, CategoryName) VALUES
 (1, 'Groceries'),
 (2, 'Electronics');
+
+```
+
+## Instructions for Loading Data
+
+**1.  Ensure Database Structure is Set Up:**
+
+Run the SQL schema to create tables as per your ER diagram.
+
+**2.  Load SQL File:**
+
+**For MySQL:**
+
+mysql -u your_username -p your_database < seed_data.sql
