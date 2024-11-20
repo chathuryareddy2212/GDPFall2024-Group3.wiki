@@ -163,6 +163,6 @@
 •	**Postconditions:** Financial data is stored, updated, and retrieved from a secure, relational database.\
 •	**Diagram Reference:** Use Case Diagram 15 – Relational Database Interaction
 
-[UML Diagrams For Use Cases](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/UML-Diagram-%E2%80%90-Updated)
+[UML Diagrams For Use Cases](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Use-Cases-Iteration-2-%E2%80%90%E2%80%90-updated)
 
 
