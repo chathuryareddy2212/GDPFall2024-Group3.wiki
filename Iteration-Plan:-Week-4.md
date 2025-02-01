@@ -2,8 +2,8 @@
 ## **Pending Tasks from Previous Iteration**
 | Task | Reason for Incompletion |
 |-------|--------------------------|
-| Create integration with Bank API | Encountered authentication issues with the bank API, requiring additional API keys and permissions. |
-| Fetch transactions from Bank API | Delay in getting API response due to rate limiting and unexpected format changes in the API data. |
+| Create integration with Bank API | We’re facing a delay in the bank API implementation due to unforeseen technical challenges. |
+| Fetch transactions from Bank API | The delay in fetching transactions is due to inconsistencies in the data format returned by the bank API. |
 
 
 ## **Tasks Moved to Current Iteration**
