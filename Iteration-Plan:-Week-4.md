@@ -1,4 +1,3 @@
-# **Iteration Plan for Next Week**
 
 ## **Pending Tasks from Previous Iteration**
 | Task | Reason for Incompletion |
