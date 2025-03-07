@@ -1,150 +1,160 @@
-</html>### Test Plan for Bearcat Finance Application
+<html>
+<body>
+<!--StartFragment--><h1 data-start="122" data-end="165">Test Plan for Bearcat Finance Application</h1>
+<h2 data-start="167" data-end="197">Last updated: March 6, 2025</h2>
+<hr data-start="199" data-end="202">
+<h3 data-start="204" data-end="220">Introduction</h3>
+<p data-start="222" data-end="593"><strong data-start="222" data-end="249">Purpose of the Document</strong>:<br data-start="250" data-end="253">
+This document outlines the testing strategy for the Bearcat Finance application. Its goal is to validate the functionality, performance, and usability of the core features, specifically focusing on unit testing. This plan aims to ensure the application functions as expected under various scenarios, including edge cases and error handling.</p>
+<p data-start="595" data-end="624"><strong data-start="595" data-end="621">Goals of the Test Plan</strong>:</p>
+<ul data-start="625" data-end="1018">
+<li data-start="625" data-end="762">Validate the functionality of core features, such as user authentication, financial data management, budget tracking, and goal setting.</li>
+<li data-start="763" data-end="902">Ensure backend (Node.js/Express) and frontend (React Native) components perform as expected, handling valid and invalid inputs correctly.</li>
+<li data-start="903" data-end="1018">Ensure seamless integration of features, maintaining data integrity, security, and performance at the unit level.</li>
+</ul>
+<p data-start="1020" data-end="1038"><strong data-start="1020" data-end="1035">Constraints</strong>:</p>
+<ul data-start="1039" data-end="1296">
+<li data-start="1039" data-end="1122">The testing focuses on unit testing and does not cover UI or integration testing.</li>
+<li data-start="1123" data-end="1223">The application uses React Native for the frontend and Node.js/Express with MySQL for the backend.</li>
+<li data-start="1224" data-end="1296">Testing will be conducted on core features, emphasizing functionality.</li>
+</ul>
+<hr data-start="1298" data-end="1301">
+<h3 data-start="1303" data-end="1317">References</h3>
+<ul data-start="1319" data-end="1418">
+<li data-start="1319" data-end="1367"><strong data-start="1321" data-end="1365"><a data-start="1323" data-end="1363" rel="noopener" href="#">Bearcat Finance Project Description</a></strong></li>
+<li data-start="1368" data-end="1418"><strong data-start="1370" data-end="1416"><a data-start="1372" data-end="1414" rel="noopener" href="#">Functional Requirements Documentation</a></strong></li>
+</ul>
+<hr data-start="1420" data-end="1423">
+<h3 data-start="1425" data-end="1437">Features</h3>
+<h4 data-start="1439" data-end="1456">To be tested</h4>
 
-#### Last updated: March 6, 2025
+Feature Description | List of Functional Requirements
+-- | --
+User Authentication | FR 1.1, 1.2, 2.1, 3.2
+User login, sign-up, password reset, MFA | FR 1.1, 1.2, 2.1, 3.2
+Budget Management | FR 4.1, 4.2, 4.3
+Budget creation, tracking, adjustments | FR 4.1, 4.2, 4.3
+Expense Management | FR 5.1, 5.2, 5.3
+Logging, categorizing, editing/deleting expenses | FR 5.1, 5.2, 5.3
+Savings Goals | FR 6.1, 6.2, 6.3
+Creating, tracking, and adjusting savings goals | FR 6.1, 6.2, 6.3
+Financial Data | FR 7.1, 7.2, 7.3
+Transaction fetching, retrieval, deletion, update | FR 7.1, 7.2, 7.3
+Real-Time Sync | FR 8.1
+Syncing data across devices in real time | FR 8.1
+Reports | FR 9.1, 9.2, 9.3
+Monthly/Weekly/Yearly reports of spending/income | FR 9.1, 9.2, 9.3
 
----
 
-### Introduction
+<hr data-start="7872" data-end="7875">
+<h3 data-start="7877" data-end="7899">Pass/Fail Criteria</h3>
+<ul data-start="7901" data-end="8189">
+<li data-start="7901" data-end="8189"><strong data-start="7903" data-end="7917">Unit Tests</strong>: A unit test is considered passed if the function returns the expected output for valid inputs. For error cases, the system should handle them gracefully (e.g., return error messages or reject invalid input). Edge cases should pass without crashes or unexpected behavior.</li>
+</ul>
+<hr data-start="8191" data-end="8194">
+<h3 data-start="8196" data-end="8208">Wiki URL</h3>
+<ul data-start="8210" data-end="8310">
+<li data-start="8210" data-end="8310"><strong data-start="8212" data-end="8241"><a data-start="8214" data-end="8239" rel="noopener" href="#">Bearcat Finance Wiki</a></strong><br data-start="8241" data-end="8244">
+<em data-start="8247" data-end="8310">To be updated based on your project’s documentation location.</em></li></ul><!--EndFragment-->
+</body>
+</html>Test Plan for Bearcat Finance Application
+Last updated: March 6, 2025
+Introduction
+Purpose of the Document:
+This document outlines the testing strategy for the Bearcat Finance application. Its goal is to validate the functionality, performance, and usability of the core features, specifically focusing on unit testing. This plan aims to ensure the application functions as expected under various scenarios, including edge cases and error handling.
 
-**Purpose of the Document**:  
-This test plan document outlines the testing strategy and approach for Bearcat Finance. The primary goal is to validate the functionality, performance, and usability of the core features in the application, specifically focusing on unit testing. The test plan aims to ensure that the system functions as expected under different scenarios, including edge cases and error handling.
+Goals of the Test Plan:
 
-**Summary of the Goals of the Test Plan**:  
-- Ensure the functionality of Bearcat Finance’s core features, such as user authentication, financial data management, budget tracking, and goal setting.
-- Validate that backend functions (Node.js/Express) and frontend components (React Native) operate correctly with valid inputs and handle invalid inputs gracefully.
-- Ensure smooth integration of features and that the application maintains data integrity, security, and performance at the unit level.
+Validate the functionality of core features, such as user authentication, financial data management, budget tracking, and goal setting.
+Ensure backend (Node.js/Express) and frontend (React Native) components perform as expected, handling valid and invalid inputs correctly.
+Ensure seamless integration of features, maintaining data integrity, security, and performance at the unit level.
+Constraints:
 
-**Constraints**:  
-- The testing focuses on unit testing and does not include UI or integration testing.
-- The application is built using React Native for the frontend and Node.js/Express with MySQL for the backend.
-- Testing will be conducted on the core features, with an emphasis on functionality validation.
+The testing focuses on unit testing and does not cover UI or integration testing.
+The application uses React Native for the frontend and Node.js/Express with MySQL for the backend.
+Testing will be conducted on core features, emphasizing functionality.
+References
+[Bearcat Finance Project Description](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Test-Plan/_edit#)
+[Functional Requirements Documentation](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Test-Plan/_edit#)
+Features
+To be tested
+Feature Description	List of Functional Requirements
+User Authentication	FR 1.1, 1.2, 2.1, 3.2
+User login, sign-up, password reset, MFA	FR 1.1, 1.2, 2.1, 3.2
+Budget Management	FR 4.1, 4.2, 4.3
+Budget creation, tracking, adjustments	FR 4.1, 4.2, 4.3
+Expense Management	FR 5.1, 5.2, 5.3
+Logging, categorizing, editing/deleting expenses	FR 5.1, 5.2, 5.3
+Savings Goals	FR 6.1, 6.2, 6.3
+Creating, tracking, and adjusting savings goals	FR 6.1, 6.2, 6.3
+Financial Data	FR 7.1, 7.2, 7.3
+Transaction fetching, retrieval, deletion, update	FR 7.1, 7.2, 7.3
+Real-Time Sync	FR 8.1
+Syncing data across devices in real time	FR 8.1
+Reports	FR 9.1, 9.2, 9.3
+Monthly/Weekly/Yearly reports of spending/income	FR 9.1, 9.2, 9.3
+Not to be tested
+Feature Description	List of Functional Requirements	Rationale
+UI/UX design	N/A	Not included in unit tests, requires visual validation.
+Cross-platform compatibility	N/A	Not within scope, unit testing focuses on functionality.
+Performance/load testing	N/A	Not covered by unit tests, performance testing is outside scope.
+Approach
+Tools
+Backend Testing (Node.js/Express):
 
----
+Jest: Unit testing framework for backend functionality.
+Sinon: Mocking library to isolate backend tests.
+MySQL: For interaction with the MySQL database.
+Frontend Testing (React Native):
 
-### References
+Jest: Unit testing framework for React Native components.
+React Testing Library: For testing React Native components and user interactions.
+Methods
+Unit Testing:
 
-- **[[Bearcat Finance Project Description](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)**  
-- **[[Functional Requirements Documentation](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)**
+Backend tests will be written in Jest to test backend functions such as user authentication and financial data management.
+Frontend tests will use Jest and React Testing Library to test React Native components in isolation.
+Mocking and Stubbing:
 
----
+Use Sinon for mocking database calls or external services during backend testing.
+Test Deliverables
+For each functional requirement, the following will be created:
 
-### Features
+Test Cases:
 
-#### To be tested
+General cases: Typical use cases to validate core functionality.
+Error cases: Handling invalid inputs or edge cases.
+Edge cases: Boundary conditions, e.g., maximum expense amount or large budget sizes.
+How It Will Be Tested:
 
-| Feature Description                               | List of Functional Requirements              |  
-| ------------------------------------------------- | -------------------------------------------- |  
-| **User Authentication**                          | FR 1.1, 1.2, 2.1, 3.2                        |  
-| User login, sign-up, password reset, MFA          | FR 1.1, 1.2, 2.1, 3.2                        |  
-| **Budget Management**                            | FR 4.1, 4.2, 4.3                            |  
-| Budget creation, tracking, adjustments            | FR 4.1, 4.2, 4.3                            |  
-| **Expense Management**                           | FR 5.1, 5.2, 5.3                            |  
-| Logging, categorizing, editing/deleting expenses  | FR 5.1, 5.2, 5.3                            |  
-| **Savings Goals**                                | FR 6.1, 6.2, 6.3                            |  
-| Creating, tracking, and adjusting savings goals   | FR 6.1, 6.2, 6.3                            |  
-| **Financial Data**                               | FR 7.1, 7.2, 7.3                            |  
-| Transaction fetching, retrieval, deletion, update | FR 7.1, 7.2, 7.3                            |  
-| **Real-Time Sync**                               | FR 8.1                                       |  
-| Syncing data across devices in real time          | FR 8.1                                       |  
-| **Reports**                                      | FR 9.1, 9.2, 9.3                            |  
-| Monthly/Weekly/Yearly reports of spending/income  | FR 9.1, 9.2, 9.3                            |  
+Unit tests will be executed using Jest for backend functions and React Testing Library for frontend components.
+Pass/Fail Criteria:
 
-#### Not to be tested
-
-| Feature Description                                    | List of Functional Requirements | Rationale                                                       |  
-| ------------------------------------------------------ | ------------------------------- | -------------------------------------------------------------- |  
-| **UI/UX design**                                       | N/A                             | Not the focus of unit tests, as it requires visual validation.   |  
-| **Cross-platform compatibility**                       | N/A                             | Not part of this test plan, as unit testing focuses on functionality. |  
-| **Performance/load testing**                           | N/A                             | Not covered in this plan; unit testing is focused on specific functionalities. |  
-
----
-
-### Approach
-
-#### Tools
-
-- **Backend Testing (Node.js/Express)**:
-  - **Jest**: Testing framework for unit tests.
-  - **Sinon**: Mocking library for isolated testing.
-  - **MySQL**: For interaction with the MySQL database to validate data storage, retrieval, and updates.
-  
-- **Frontend Testing (React Native)**:
-  - **Jest**: Unit testing framework for React Native components.
-  - **React Testing Library**: For testing React Native components and simulating user interaction.
-  
-#### Methods
-
-- **Unit Testing**:  
-   - For backend, Jest will validate individual backend functions (e.g., user authentication, financial data management).
-   - For frontend, Jest and React Testing Library will test React Native components in isolation.
-  
-- **Mocking and Stubbing**:  
-   - Use **Sinon** to mock functions or database calls during backend testing.
-  
----
-
-### Test Deliverables
-
-For each functional requirement, the following deliverables will be created:
-
-1. **Test Cases**:
-   - Test cases will be documented for each feature and functional requirement. These will include:
-     - **General cases**: Typical use cases to validate core functionality.
-     - **Error cases**: Input or edge cases that may trigger error handling or validation logic.
-     - **Edge cases**: Boundary scenarios that test the limits of input data (e.g., maximum expense amount, large budgets).
-  
-2. **How It Will Be Tested**:  
-   - Unit tests will be executed using Jest for backend functions and React Testing Library for frontend components.
-   - Each unit test will test a specific function or component in isolation, ensuring it behaves as expected for a variety of inputs.
-
-3. **Pass/Fail Criteria**:  
-   - **Unit Tests**: A unit test is considered passed if the function/component returns the expected result based on input and edge cases.
-
----
-
-### Test Cases
-
-#### **User Authentication**
-
-| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
-| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
-| FR 1.1      | System authenticates correct credentials             | Unit      |                    |           |  
-| FR 1.2      | System rejects incorrect password                    | Unit      |                    |           |  
-| FR 1.2      | UI feedback on incorrect password                    | UI (Selenium) |              |           |  
-
-#### **Budget Management**
-
-| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
-| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
-| FR 4.1      | System creates budget                               | Unit      |                    |           |  
-| FR 4.2      | System tracks budget changes                        | Unit      |                    |           |  
-| FR 4.3      | System adjusts budget based on spending pattern      | Unit      |                    |           |  
-
-#### **Expense Management**
-
-| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
-| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
-| FR 5.1      | System logs valid expense                           | Unit      |                    |           |  
-| FR 5.2      | System categorizes expense correctly                | Unit      |                    |           |  
-| FR 5.3      | System deletes/edits expenses                       | Unit      |                    |           |  
-
-#### **Savings Goals**
-
-| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
-| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
-| FR 6.1      | System creates savings goals                        | Unit      |                    |           |  
-| FR 6.2      | System tracks progress of savings goals             | Unit      |                    |           |  
-| FR 6.3      | System adjusts savings goals                        | Unit      |                    |           |  
-
----
-
-### Pass/Fail Criteria
-
-- **Unit Tests**: A unit test is considered passed if the function returns the expected output for valid inputs. For error cases, the system should behave as expected (e.g., return an error message or reject invalid input). Edge cases should pass without causing crashes or unexpected behavior.
-
----
-
-### Wiki URL
-
-- **[[Bearcat Finance Wiki](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)**  
-   *To be updated based on your project's documentation location.*
+A unit test passes if the function/component returns the expected result for given inputs and edge cases.
+Test Cases
+User Authentication
+Requirement	Test Case Description	Test Type	Person Responsible	Completed
+FR 1.1	System authenticates correct credentials	Unit		
+FR 1.1	System authenticates correct credentials	UI (Selenium)		
+FR 1.2	System rejects incorrect password	Unit		
+FR 1.2	UI feedback when credentials are incorrect	UI (Selenium)		
+Budget Management
+Requirement	Test Case Description	Test Type	Person Responsible	Completed
+FR 4.1	System creates budget	Unit		
+FR 4.2	System tracks budget changes	Unit		
+FR 4.3	System adjusts budget based on spending pattern	Unit		
+Expense Management
+Requirement	Test Case Description	Test Type	Person Responsible	Completed
+FR 5.1	System logs valid expense	Unit		
+FR 5.2	System categorizes expense correctly	Unit		
+FR 5.3	System deletes/edits expenses	Unit		
+Savings Goals
+Requirement	Test Case Description	Test Type	Person Responsible	Completed
+FR 6.1	System creates savings goals	Unit		
+FR 6.2	System tracks progress of savings goals	Unit		
+FR 6.3	System adjusts savings goals	Unit		
+Pass/Fail Criteria
+Unit Tests: A unit test is considered passed if the function returns the expected output for valid inputs. For error cases, the system should handle them gracefully (e.g., return error messages or reject invalid input). Edge cases should pass without crashes or unexpected behavior.
+Wiki URL
+[Bearcat Finance Wiki](https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Test-Plan/_edit#)
+To be updated based on your project’s documentation location.
