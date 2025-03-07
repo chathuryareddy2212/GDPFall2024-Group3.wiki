@@ -83,8 +83,8 @@ This test plan document outlines the testing strategy and approach for Bearcat F
 
 ### References
 
-- **[[Bearcat Finance Project Description](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](#)**  
-- **[[Functional Requirements Documentation](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](#)**
+- **[[Bearcat Finance Project Description](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)**  
+- **[[Functional Requirements Documentation](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)**
 
 ---
 
@@ -92,30 +92,30 @@ This test plan document outlines the testing strategy and approach for Bearcat F
 
 #### To be tested
 
-| Feature Description                              | List of Functional Requirements                       |  
-| ------------------------------------------------ | ----------------------------------------------------- |  
-| **User Authentication**                         | FR 1.1, 1.2, 2.1, 3.2                                |  
-| User login, sign-up, password reset, MFA         | FR 1.1, 1.2, 2.1, 3.2                                |  
-| **Budget Management**                           | FR 4.1, 4.2, 4.3                                    |  
-| Budget creation, tracking, adjustments           | FR 4.1, 4.2, 4.3                                    |  
-| **Expense Management**                          | FR 5.1, 5.2, 5.3                                    |  
-| Logging, categorizing, editing/deleting expenses | FR 5.1, 5.2, 5.3                                    |  
-| **Savings Goals**                               | FR 6.1, 6.2, 6.3                                    |  
-| Creating, tracking, and adjusting savings goals  | FR 6.1, 6.2, 6.3                                    |  
-| **Financial Data**                              | FR 7.1, 7.2, 7.3                                    |  
-| Transaction fetching, retrieval, deletion, update | FR 7.1, 7.2, 7.3                                    |  
-| **Real-Time Sync**                              | FR 8.1                                               |  
-| Syncing data across devices in real time         | FR 8.1                                               |  
-| **Reports**                                     | FR 9.1, 9.2, 9.3                                    |  
-| Monthly/Weekly/Yearly reports of spending/income | FR 9.1, 9.2, 9.3                                    |  
+| Feature Description                               | List of Functional Requirements              |  
+| ------------------------------------------------- | -------------------------------------------- |  
+| **User Authentication**                          | FR 1.1, 1.2, 2.1, 3.2                        |  
+| User login, sign-up, password reset, MFA          | FR 1.1, 1.2, 2.1, 3.2                        |  
+| **Budget Management**                            | FR 4.1, 4.2, 4.3                            |  
+| Budget creation, tracking, adjustments            | FR 4.1, 4.2, 4.3                            |  
+| **Expense Management**                           | FR 5.1, 5.2, 5.3                            |  
+| Logging, categorizing, editing/deleting expenses  | FR 5.1, 5.2, 5.3                            |  
+| **Savings Goals**                                | FR 6.1, 6.2, 6.3                            |  
+| Creating, tracking, and adjusting savings goals   | FR 6.1, 6.2, 6.3                            |  
+| **Financial Data**                               | FR 7.1, 7.2, 7.3                            |  
+| Transaction fetching, retrieval, deletion, update | FR 7.1, 7.2, 7.3                            |  
+| **Real-Time Sync**                               | FR 8.1                                       |  
+| Syncing data across devices in real time          | FR 8.1                                       |  
+| **Reports**                                      | FR 9.1, 9.2, 9.3                            |  
+| Monthly/Weekly/Yearly reports of spending/income  | FR 9.1, 9.2, 9.3                            |  
 
 #### Not to be tested
 
-| Feature Description                                 | List of Functional Requirements  | Rationale                                                |  
-| --------------------------------------------------- | -------------------------------- | ------------------------------------------------------- |  
-| **UI/UX design**                                    | N/A                              | Not the focus of unit tests, as it requires visual validation.  |  
-| **Cross-platform compatibility**                    | N/A                              | Not part of this test plan, as unit testing focuses on functionality. |  
-| **Performance/load testing**                        | N/A                              | Not covered in this plan; unit testing is focused on specific functionalities. |
+| Feature Description                                    | List of Functional Requirements | Rationale                                                       |  
+| ------------------------------------------------------ | ------------------------------- | -------------------------------------------------------------- |  
+| **UI/UX design**                                       | N/A                             | Not the focus of unit tests, as it requires visual validation.   |  
+| **Cross-platform compatibility**                       | N/A                             | Not part of this test plan, as unit testing focuses on functionality. |  
+| **Performance/load testing**                           | N/A                             | Not covered in this plan; unit testing is focused on specific functionalities. |  
 
 ---
 
@@ -152,7 +152,7 @@ For each functional requirement, the following deliverables will be created:
      - **General cases**: Typical use cases to validate core functionality.
      - **Error cases**: Input or edge cases that may trigger error handling or validation logic.
      - **Edge cases**: Boundary scenarios that test the limits of input data (e.g., maximum expense amount, large budgets).
-
+  
 2. **How It Will Be Tested**:  
    - Unit tests will be executed using Jest for backend functions and React Testing Library for frontend components.
    - Each unit test will test a specific function or component in isolation, ensuring it behaves as expected for a variety of inputs.
@@ -166,35 +166,35 @@ For each functional requirement, the following deliverables will be created:
 
 #### **User Authentication**
 
-| Requirement  | Test Case Description                             | Test Type      | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | --------- |  
-| FR 1.1       | System authenticates correct credentials         | Unit           |           |  
-| FR 1.2       | System rejects incorrect password                | Unit           |           |  
-| FR 1.2       | UI feedback on incorrect password                | UI             |           |  
+| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
+| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
+| FR 1.1      | System authenticates correct credentials             | Unit      |                    |           |  
+| FR 1.2      | System rejects incorrect password                    | Unit      |                    |           |  
+| FR 1.2      | UI feedback on incorrect password                    | UI (Selenium) |              |           |  
 
 #### **Budget Management**
 
-| Requirement  | Test Case Description                             | Test Type      | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | --------- |  
-| FR 4.1       | System creates budget                           | Unit           |           |  
-| FR 4.2       | System tracks budget changes                    | Unit           |           |  
-| FR 4.3       | System adjusts budget based on spending pattern  | Unit           |           |  
+| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
+| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
+| FR 4.1      | System creates budget                               | Unit      |                    |           |  
+| FR 4.2      | System tracks budget changes                        | Unit      |                    |           |  
+| FR 4.3      | System adjusts budget based on spending pattern      | Unit      |                    |           |  
 
 #### **Expense Management**
 
-| Requirement  | Test Case Description                             | Test Type      | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | --------- |  
-| FR 5.1       | System logs valid expense                       | Unit           |           |  
-| FR 5.2       | System categorizes expense correctly            | Unit           |           |  
-| FR 5.3       | System deletes/edits expenses                   | Unit           |           |  
+| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
+| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
+| FR 5.1      | System logs valid expense                           | Unit      |                    |           |  
+| FR 5.2      | System categorizes expense correctly                | Unit      |                    |           |  
+| FR 5.3      | System deletes/edits expenses                       | Unit      |                    |           |  
 
 #### **Savings Goals**
 
-| Requirement  | Test Case Description                             | Test Type      | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | --------- |  
-| FR 6.1       | System creates savings goals                    | Unit           |           |  
-| FR 6.2       | System tracks progress of savings goals         | Unit           |           |  
-| FR 6.3       | System adjusts savings goals                    | Unit           |           |  
+| Requirement | Test Case Description                               | Test Type | Person Responsible | Completed |  
+| ----------- | --------------------------------------------------- | --------- | ------------------ | --------- |  
+| FR 6.1      | System creates savings goals                        | Unit      |                    |           |  
+| FR 6.2      | System tracks progress of savings goals             | Unit      |                    |           |  
+| FR 6.3      | System adjusts savings goals                        | Unit      |                    |           |  
 
 ---
 
@@ -206,5 +206,5 @@ For each functional requirement, the following deliverables will be created:
 
 ### Wiki URL
 
-- **[[Bearcat Finance Wiki](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](#)**  
+- **[[Bearcat Finance Wiki](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)](https://chatgpt.com/c/67ca20fc-7728-8013-90be-46e9da6d0e5e#)**  
    *To be updated based on your project's documentation location.*
