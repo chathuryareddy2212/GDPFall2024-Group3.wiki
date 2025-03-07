@@ -99,41 +99,90 @@ For each functional requirement, the following will be created:
    - A unit test passes if the function/component returns the expected result for given inputs and edge cases.
 
 ---
+# Test Cases
 
-### Test Cases
+## User Authentication
 
-#### **User Authentication**
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 1.1      | System authenticates correct credentials         | Unit             |                    |           |
+| FR 1.1      | System authenticates correct credentials         | UI (Selenium)    |                    |           |
+| FR 1.2      | System rejects incorrect password                | Unit             |                    |           |
+| FR 1.2      | UI feedback when credentials are incorrect       | UI (Selenium)    |                    |           |
+| FR 2.1      | Test User Login                                  | Unit             |                    |           |
+| FR 2.1      | Test User Login UI Feedback                      | UI (Selenium)    |                    |           |
+| FR 3.2      | Test Multi-Factor Authentication (MFA)           | Unit             |                    |           |
 
-| Requirement  | Test Case Description                             | Test Type      | Person Responsible | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | ------------------ | --------- |  
-| FR 1.1       | System authenticates correct credentials         | Unit           |                    |           |  
-| FR 1.1       | System authenticates correct credentials         | UI (Selenium)  |                    |           |  
-| FR 1.2       | System rejects incorrect password                | Unit           |                    |           |  
-| FR 1.2       | UI feedback when credentials are incorrect       | UI (Selenium)  |                    |           |  
+---
 
-#### **Budget Management**
+## Budget Management
 
-| Requirement  | Test Case Description                             | Test Type      | Person Responsible | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | ------------------ | --------- |  
-| FR 4.1       | System creates budget                           | Unit           |                    |           |  
-| FR 4.2       | System tracks budget changes                    | Unit           |                    |           |  
-| FR 4.3       | System adjusts budget based on spending pattern  | Unit           |                    |           |  
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 4.1      | System creates budget                            | Unit             |                    |           |
+| FR 4.2      | System tracks budget changes                     | Unit             |                    |           |
+| FR 4.3      | System adjusts budget based on spending pattern  | Unit             |                    |           |
+| FR 4.3      | Test Budget Creation                             | UI (Selenium)    |                    |           |
 
-#### **Expense Management**
+---
 
-| Requirement  | Test Case Description                             | Test Type      | Person Responsible | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | ------------------ | --------- |  
-| FR 5.1       | System logs valid expense                       | Unit           |                    |           |  
-| FR 5.2       | System categorizes expense correctly            | Unit           |                    |           |  
-| FR 5.3       | System deletes/edits expenses                   | Unit           |                    |           |  
+## Expense Management
 
-#### **Savings Goals**
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 5.1      | System logs valid expense                        | Unit             |                    |           |
+| FR 5.2      | System categorizes expense correctly             | Unit             |                    |           |
+| FR 5.3      | System deletes/edits expenses                    | Unit             |                    |           |
+| FR 5.1      | Test Expense Logging                             | UI (Selenium)    |                    |           |
+| FR 5.2      | Test Expense Categorization                      | UI (Selenium)    |                    |           |
 
-| Requirement  | Test Case Description                             | Test Type      | Person Responsible | Completed |  
-| ------------ | ----------------------------------------------- | -------------- | ------------------ | --------- |  
-| FR 6.1       | System creates savings goals                    | Unit           |                    |           |  
-| FR 6.2       | System tracks progress of savings goals         | Unit           |                    |           |  
-| FR 6.3       | System adjusts savings goals                    | Unit           |                    |           |  
+---
+
+## Savings Goals
+
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 6.1      | System creates savings goals                     | Unit             |                    |           |
+| FR 6.2      | System tracks progress of savings goals          | Unit             |                    |           |
+| FR 6.3      | System adjusts savings goals                     | Unit             |                    |           |
+| FR 6.1      | Test Savings Goal Creation                       | UI (Selenium)    |                    |           |
+| FR 6.2      | Test Savings Progress Tracking                   | UI (Selenium)    |                    |           |
+
+---
+
+## Reports
+
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 9.1      | Test Dashboard Reports                           | Unit             |                    |           |
+| FR 9.1      | Test Reports for Monthly/Weekly/Yearly Summary   | UI (Selenium)    |                    |           |
+
+---
+
+## Financial Data
+
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 7.1      | Test Bank Transaction Fetching                   | Unit             |                    |           |
+| FR 7.2      | Test Financial Data Retrieval                     | Unit             |                    |           |
+| FR 7.3      | Test Financial Data Deletion                     | Unit             |                    |           |
+| FR 7.4      | Test Financial Data Updation                     | Unit             |                    |           |
+
+---
+
+## Real-Time Sync
+
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 8.1      | Test Real-Time Data Sync                         | Unit             |                    |           |
+
+---
+
+## Bank API Integration
+
+| Requirement | Test Case Description                             | Test Type        | Person Responsible | Completed |
+| ----------- | ----------------------------------------------- | ---------------  | ------------------ | --------- |
+| FR 7.1      | Test Bank API Integration                        | Unit             |                    |           |
 
 ---
 
