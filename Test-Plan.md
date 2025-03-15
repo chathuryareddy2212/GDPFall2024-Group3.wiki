@@ -20,7 +20,7 @@ This document outlines the testing strategy for the Bearcat Finance application.
 
 ## References  
 - Bearcat Finance Project Description  
-- Functional Requirements Documentation  
+- [Functional Requirements Documentation] (https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Functional-Requirements-List-%E2%80%93-Final) \ 
 
 ## Features  
 
