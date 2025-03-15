@@ -26,33 +26,35 @@ This document outlines the testing strategy for the Bearcat Finance application.
 
 ### To Be Tested  
 
-| Feature Description    | List of Functional Requirements |
-|------------------------|--------------------------------|
-| **User Authentication**  | FR 1.1, 1.2, 2.1, 3.2  |
-| User login, sign-up, password reset, MFA, sign-out | FR 1.1, 1.2, 2.1, 3.2  |
-| **User Updates**  | FR 10.1  |
-| Updating user information, security settings | FR 10.1  |
-| **Budget Management**  | FR 4.1, 4.2, 4.3  |
-| Budget creation, tracking, adjustments | FR 4.1, 4.2, 4.3  |
-| **Expense Management**  | FR 5.1, 5.2, 5.3  |
-| Logging, categorizing, editing/deleting expenses | FR 5.1, 5.2, 5.3  |
-| **Savings Goals**  | FR 6.1, 6.2, 6.3  |
-| Creating, tracking, and adjusting savings goals | FR 6.1, 6.2, 6.3  |
-| **Financial Data Updates**  | FR 7.1, 7.2, 7.3  |
-| Transaction fetching, retrieval, deletion, update | FR 7.1, 7.2, 7.3  |
-| **Real-Time Sync**  | FR 8.1  |
-| Syncing data across devices in real-time | FR 8.1  |
-| **Reports**  | FR 9.1, 9.2, 9.3  |
-| Monthly/Weekly/Yearly reports of spending/income | FR 9.1, 9.2, 9.3  |
-| **High Availability**  | FR 11.1  |
-| Ensuring application remains available and operational during failures | FR 11.1  |
 
-### Not to Be Tested  
+| Feature Description | List of Functional Requirements |
+|----------------------|--------------------------------|
+| User Authentication | FR 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 |
+| User login, sign-up, password reset, MFA, sign-out | FR 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 |
+| User Updates | FR 10.1 |
+| Updating user information, security settings | FR 10.1 |
+| Budget Management | FR 2.1, 2.2, 10.2 |
+| Budget creation, tracking, adjustments | FR 2.1, 2.2, 10.2 |
+| Expense Management | FR 2.3, 2.4, 10.2 |
+| Logging, categorizing, editing/deleting expenses | FR 2.3, 2.4, 10.2 |
+| Savings Goals | FR 3.1, 3.2, 10.1 |
+| Creating, tracking, and adjusting savings goals | FR 3.1, 3.2, 10.1 |
+| Financial Data Updates | FR 9.1, 9.2, 9.3 |
+| Transaction fetching, retrieval, deletion, update | FR 9.1, 9.2, 9.3 |
+| Real-Time Sync | FR 4.3 |
+| Syncing data across devices in real-time | FR 4.3 |
+| Reports | FR 4.1, 4.4 |
+| Monthly/Weekly/Yearly reports of spending/income | FR 4.1, 4.4 |
+| High Availability | FR 7.1 |
+| Ensuring application remains available and operational during failures | FR 7.1 |
 
-| Feature Description    | List of Functional Requirements | Rationale |
-|------------------------|--------------------------------|-----------|
-| UI/UX design  | N/A  | Not included in unit tests, requires visual validation.  |
-| Performance/load testing  | N/A  | Not covered by unit tests, requires dedicated performance testing.  |
+## Not to Be Tested
+
+| Feature Description | List of Functional Requirements | Rationale |
+|----------------------|--------------------------------|-----------|
+| UI/UX design | N/A | Not included in unit tests, requires visual validation. |
+| Performance/load testing | N/A | Not covered by unit tests, requires dedicated performance testing. |
+
 
 ## Approach  
 
