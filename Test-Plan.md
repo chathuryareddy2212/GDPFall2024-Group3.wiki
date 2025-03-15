@@ -95,30 +95,76 @@ For each functional requirement, the following will be created:
 
 ## Test Cases  
 
-### User Authentication  
+### Login Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 1.1 | System authenticates correct credentials | Unit | | |
+| FR 1.1 | System authenticates correct credentials | UI (Selenium) | | |
+| FR 1.2 | System rejects incorrect password | Unit | | |
+| FR 1.2 | UI feedback when incorrect password entered | UI (Selenium) | | |
+| FR 1.3 | Test User Login | Unit/UI | | |
+| FR 1.4 | Test User Signup | Unit/UI | | |
+| FR 1.5 | Test User Password Reset | Unit/UI | | |
+| FR 1.6 | Test Multi-Factor Authentication (MFA) | Security | | |
 
-| Requirement | Test Case Description | Test Type | Status |
-|------------|----------------------|----------|--------|
-| FR 1.1 | System authenticates correct credentials | Unit | Pending |
-| FR 1.2 | System rejects incorrect password | Unit | Pending |
-| FR 2.1 | Test User Login UI Feedback | UI | Pending |
-| FR 3.2 | Test Multi-Factor Authentication (MFA) | Unit | Pending |
-| FR 10.1 | Test User Update | Unit | Pending |
-| FR 10.2 | Test User Signout | Unit | Pending |
+### Budget Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 2.1 | Test Budget Creation | Unit/UI | | |
+| FR 2.2 | Test Budget Tracking | Unit/UI | | |
+| FR 10.2 | Test Add expense to budget | Unit/UI | | |
 
-### Financial Data Updates  
+### Expense Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 2.3 | Test Expense Logging | Unit/UI | | |
+| FR 2.4 | Test Expense Categorization | Unit/UI | | |
 
-| Requirement | Test Case Description | Test Type | Status |
-|------------|----------------------|----------|--------|
-| FR 7.1 | Test Financial Data Update | Integration | Pending |
-| FR 7.2 | Test Transaction Fetching | Integration | Pending |
-| FR 7.3 | Test Bank API Integration | Integration | Pending |
+### Savings Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 3.1 | Test Savings Goal Creation | Unit/UI | | |
+| FR 3.2 | Test Savings Progress Tracking | Unit/UI | | |
+| FR 10.1 | Test Add expense to saving goal | Unit/UI | | |
 
-### High Availability  
+### Reports Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 4.1 | Test Dashboard Reports | UI | | |
+| FR 4.4 | Test Interactive Charts | UI | | |
 
-| Requirement | Test Case Description | Test Type | Status |
-|------------|----------------------|----------|--------|
-| FR 11.1 | Test System Availability During Failures | Integration | Pending |
+### Integration Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 4.2 | Test Bank Transaction Fetching | Integration | | |
+| FR 4.3 | Test Real-Time Data Sync | Integration | | |
+| FR 5.1 | Test Bank API Integration | Integration | | |
+| FR 5.2 | Test External API Access | Integration | | |
+
+### Interface Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 6.1 | Test Budget Management Interface | UI | | |
+| FR 6.2 | Test Savings Management Interface | UI | | |
+| FR 6.3 | Test Expense Management Interface | UI | | |
+
+### Performance Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 7.1 | Test High Availability & Data Updates | Performance | | |
+
+### Security Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 8.1 | Test Data Encryption at Rest | Security | | |
+| FR 8.2 | Test Data Encryption in Transit | Security | | |
+
+### Database Tests
+| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
+|------------|----------------------|----------|--------------------|-----------|
+| FR 9.1 | Test Financial Data Storage | Database | | |
+| FR 9.2 | Test Financial Data Retrieval | Database | | |
+| FR 9.3 | Test Financial Data Deletion | Database | | |
 
 ## Pass/Fail Criteria  
 
