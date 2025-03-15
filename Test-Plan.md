@@ -95,76 +95,84 @@ For each functional requirement, the following will be created:
 - **Pass/Fail Criteria**:  
   - A unit test passes if the function/component returns the expected result for given inputs and edge cases.  
 
-## Test Cases  
+### User Authentication
 
-### Login Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 1.1 | System authenticates correct credentials | Unit |Dinesh |Yes |
-| FR 1.1 | System authenticates correct credentials | UI (Selenium) |Anil |Yes |
-| FR 1.2 | System rejects incorrect password | Unit |Dinesh |Yes |
-| FR 1.2 | UI feedback when incorrect password entered | UI (Selenium) |Nihitha |Yes |
-| FR 1.3 | Test User Login | Unit/UI |Chathurya |Yes |
-| FR 1.4 | Test User Signup | Unit/UI |Kalyan |Yes |
-| FR 1.5 | Test User Password Reset | Unit/UI |Chathurya |Yes |
-| FR 1.6 | Test Multi-Factor Authentication (MFA) | Security |Kalyan |Yes |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|
+| FR 1.1      | System authenticates correct credentials     | Unit      |      Dinesh              |    yes       |
+| FR 1.2      | System rejects incorrect password           | Unit      |     Anil               |      yes     |
+| FR 2.1      | Test User Login UI Feedback                 | UI        |        Dinesh            |     yes      |
+| FR 3.2      | Test Multi-Factor Authentication (MFA)      | Unit      |         Chathurya          |   yes        |
+| FR 10.1     | Test User Update                            | Unit      |         Kalyan           |    yes       |
+| FR 10.2     | Test User Signout                           | Unit      |          Nihitha          |     yes      |
 
-### Budget Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 2.1 | Test Budget Creation | Unit/UI |Dinesh |No |
-| FR 2.2 | Test Budget Tracking | Unit/UI |Nihitha|No |
-| FR 10.2 | Test Add expense to budget | Unit/UI |Chathurya|No |
+---
 
-### Expense Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 2.3 | Test Expense Logging | Unit/UI |Anil|No |
-| FR 2.4 | Test Expense Categorization | Unit/UI |Kalyan |No |
+### Budget Management
 
-### Savings Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 3.1 | Test Savings Goal Creation | Unit/UI |Kalyan |No |
-| FR 3.2 | Test Savings Progress Tracking | Unit/UI |Anil |No |
-| FR 10.1 | Test Add expense to saving goal | Unit/UI |Dinesh |No |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|
+| FR 4.1      | Test Create Budget                          | Unit      |        Dinesh            |  yes         |
+| FR 4.2      | Test Fetch Budget                           | Unit      |          Kalyan          |     yes      |
+| FR 4.3      | Test Update Budget                          | Unit      |         Nihitha           |    yes       |
+| FR 4.4      | Test Delete Budget                          | Unit      |          Anil          |     yes      |
 
-### Reports Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 4.1 | Test Dashboard Reports | UI |Nihitha |No |
-| FR 4.4 | Test Interactive Charts | UI |Chathurya |No |
+---
 
-### Integration Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 4.2 | Test Bank Transaction Fetching | Integration |Nihitha |No |
-| FR 4.3 | Test Real-Time Data Sync | Integration |kalyan |No |
-| FR 5.1 | Test Bank API Integration | Integration |Anil |No |
-| FR 5.2 | Test External API Access | Integration |Dinesh |No |
+### Expense Management
 
-### Interface Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 6.1 | Test Budget Management Interface | UI |Dinesh |No |
-| FR 6.2 | Test Savings Management Interface | UI |Anil |No |
-| FR 6.3 | Test Expense Management Interface | UI |Chathurya |No |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|
+| FR 5.1      | Test Create Expense                         | Unit      |       Chathurya             |      yes     |
+| FR 5.2      | Test Fetch Expense                          | Unit      |        Anil            |     yes      |
+| FR 5.3      | Test Update Expense                         | Unit      |        Dinesh            |     yes      |
+| FR 5.4      | Test Delete Expense                         | Unit      |         Kalyan           |     yes      |
 
-### Performance Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 7.1 | Test High Availability & Data Updates | Performance |Dinesh |No |
+---
 
-### Security Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 8.1 | Test Data Encryption at Rest | Security |Nihitha |No |
-| FR 8.2 | Test Data Encryption in Transit | Security |Dinesh| No |
+### Savings Goals
 
-### Database Tests
-| Requirement | Test Case Description | Test Type | Person Responsible | Completed |
-|------------|----------------------|----------|--------------------|-----------|
-| FR 9.1 | Test Financial Data Storage | Database |Dinesh |No |
-| FR 9.2 | Test Financial Data Retrieval | Database |Chathurya |No |
-| FR 9.3 | Test Financial Data Deletion | Database |Kalyan |No |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|
+| FR 6.1      | Test Create Savings Goal                    | Unit      |     Kalyan               |    yes       |
+| FR 6.2      | Test Fetch Savings Goal                     | Unit      |       Nihitha             |   yes        |
+| FR 6.3      | Test Update Savings Goal                    | Unit      |        Anil            |      yes     |
+| FR 6.4      | Test Delete Savings Goal                    | Unit      |        Dinesh            |    yes       |
 
+---
+
+### Financial Data Updates
+
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|
+| FR 7.1      | Test Fetch Financial Data                   | Unit      |      Dinesh              |    yes       |
+| FR 7.2      | Test Update Financial Data                  | Unit      |       Kalyan             |       yes    |
+| FR 7.3      | Test Delete Financial Data                  | Unit      |       Chathurya             |     yes      |
+
+---
+
+### Real-Time Sync
+
+| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed |
+|-------------|---------------------------------------------|-------------|--------------------|-----------|
+| FR 8.1      | Test Real-Time Sync Across Devices          | Integration |         Dinesh           |      Yes     |
+
+---
+
+### Reports
+
+| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed |
+|-------------|---------------------------------------------|-------------|--------------------|-----------|
+| FR 9.1      | Test Monthly Report                         | Integration |     Kalyan               |   No        |
+| FR 9.2      | Test Weekly Report                          | Integration |      Nihitha              |     No      |
+| FR 9.3      | Test Yearly Report                          | Integration |        Dinesh            |      No     |
+
+---
+
+### High Availability
+
+| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed |
+|-------------|---------------------------------------------|-------------|--------------------|-----------|
+| FR 11.1     | Test System Availability During Failures    | Integration |        Chathurya   |    No   |
+
+---
