@@ -19,8 +19,8 @@ This document outlines the testing strategy for the Bearcat Finance application.
 - Testing will emphasize functionality, security, and synchronization across multiple devices.  
 
 ## References  
-- [Bearcat Finance Project Charter] (https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Project-Charter-(Iteration-1)) \ 
-- [Functional Requirements Documentation] (https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Functional-Requirements-List-%E2%80%93-Final) \ 
+- [Bearcat Finance Project Charter] (https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Project-Charter-(Iteration-1)) 
+- [Functional Requirements Documentation] (https://github.com/chathuryareddy2212/GDPFall2024-Group3/wiki/Functional-Requirements-List-%E2%80%93-Final) 
 
 ## Features  
 
