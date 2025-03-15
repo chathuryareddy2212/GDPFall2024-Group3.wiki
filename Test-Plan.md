@@ -1,4 +1,4 @@
-# Test Plan for Bearcat Finance Application  
+# Bearcat Finance Application  
 **Last updated: March 14, 2025**  
 
 ## Introduction  
@@ -6,7 +6,7 @@
 ### Purpose of the Document  
 This document outlines the testing strategy for the Bearcat Finance application. Its goal is to validate the functionality, performance, usability, and real-time synchronization of core features. The plan ensures the application functions correctly under various scenarios, including edge cases, error handling, and high availability.  
 
-### Goals of the Test Plan  
+### Summary of the goals of the Test Plan  
 - Validate the functionality of core features, such as user authentication, financial data management, expense tracking, budget tracking, savings goal tracking, real-time updates, and data synchronization.  
 - Ensure backend (Golang/Echo) and frontend (React Native) components perform as expected, handling valid and invalid inputs correctly.  
 - Verify seamless integration of features while maintaining data integrity, security, and high availability.  
