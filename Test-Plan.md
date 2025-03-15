@@ -168,10 +168,3 @@ For each functional requirement, the following will be created:
 | FR 9.2 | Test Financial Data Retrieval | Database | | |
 | FR 9.3 | Test Financial Data Deletion | Database | | |
 
-## Pass/Fail Criteria  
-
-- **Unit Tests**: A test passes if it returns the expected output for valid inputs and handles errors gracefully.  
-- **Integration Tests**: Data changes must reflect correctly across modules without inconsistencies.  
-
-## Wiki URL  
-Bearcat Finance Wiki – *To be updated based on documentation location.*  
