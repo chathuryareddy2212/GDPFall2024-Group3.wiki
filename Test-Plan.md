@@ -100,71 +100,71 @@ For each functional requirement, the following will be created:
 ### Login Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 1.1 | System authenticates correct credentials | Unit | | |
-| FR 1.1 | System authenticates correct credentials | UI (Selenium) | | |
-| FR 1.2 | System rejects incorrect password | Unit | | |
-| FR 1.2 | UI feedback when incorrect password entered | UI (Selenium) | | |
-| FR 1.3 | Test User Login | Unit/UI | | |
-| FR 1.4 | Test User Signup | Unit/UI | | |
-| FR 1.5 | Test User Password Reset | Unit/UI | | |
-| FR 1.6 | Test Multi-Factor Authentication (MFA) | Security | | |
+| FR 1.1 | System authenticates correct credentials | Unit |Dinesh |Yes |
+| FR 1.1 | System authenticates correct credentials | UI (Selenium) |Anil |Yes |
+| FR 1.2 | System rejects incorrect password | Unit |Dinesh |Yes |
+| FR 1.2 | UI feedback when incorrect password entered | UI (Selenium) |Nihitha |Yes |
+| FR 1.3 | Test User Login | Unit/UI |Chathurya |Yes |
+| FR 1.4 | Test User Signup | Unit/UI |Kalyan |Yes |
+| FR 1.5 | Test User Password Reset | Unit/UI |Chathurya |Yes |
+| FR 1.6 | Test Multi-Factor Authentication (MFA) | Security |Kalyan |Yes |
 
 ### Budget Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 2.1 | Test Budget Creation | Unit/UI | | |
-| FR 2.2 | Test Budget Tracking | Unit/UI | | |
-| FR 10.2 | Test Add expense to budget | Unit/UI | | |
+| FR 2.1 | Test Budget Creation | Unit/UI |Dinesh |No |
+| FR 2.2 | Test Budget Tracking | Unit/UI |Nihitha|No |
+| FR 10.2 | Test Add expense to budget | Unit/UI |Chathurya|No |
 
 ### Expense Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 2.3 | Test Expense Logging | Unit/UI | | |
-| FR 2.4 | Test Expense Categorization | Unit/UI | | |
+| FR 2.3 | Test Expense Logging | Unit/UI |Anil|No |
+| FR 2.4 | Test Expense Categorization | Unit/UI |Kalyan |No |
 
 ### Savings Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 3.1 | Test Savings Goal Creation | Unit/UI | | |
-| FR 3.2 | Test Savings Progress Tracking | Unit/UI | | |
-| FR 10.1 | Test Add expense to saving goal | Unit/UI | | |
+| FR 3.1 | Test Savings Goal Creation | Unit/UI |Kalyan |No |
+| FR 3.2 | Test Savings Progress Tracking | Unit/UI |Anil |No |
+| FR 10.1 | Test Add expense to saving goal | Unit/UI |Dinesh |No |
 
 ### Reports Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 4.1 | Test Dashboard Reports | UI | | |
-| FR 4.4 | Test Interactive Charts | UI | | |
+| FR 4.1 | Test Dashboard Reports | UI |Nihitha |No |
+| FR 4.4 | Test Interactive Charts | UI |Chathurya |No |
 
 ### Integration Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 4.2 | Test Bank Transaction Fetching | Integration | | |
-| FR 4.3 | Test Real-Time Data Sync | Integration | | |
-| FR 5.1 | Test Bank API Integration | Integration | | |
-| FR 5.2 | Test External API Access | Integration | | |
+| FR 4.2 | Test Bank Transaction Fetching | Integration |Nihitha |No |
+| FR 4.3 | Test Real-Time Data Sync | Integration |kalyan |No |
+| FR 5.1 | Test Bank API Integration | Integration |Anil |No |
+| FR 5.2 | Test External API Access | Integration |Dinesh |No |
 
 ### Interface Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 6.1 | Test Budget Management Interface | UI | | |
-| FR 6.2 | Test Savings Management Interface | UI | | |
-| FR 6.3 | Test Expense Management Interface | UI | | |
+| FR 6.1 | Test Budget Management Interface | UI |Dinesh |No |
+| FR 6.2 | Test Savings Management Interface | UI |Anil |No |
+| FR 6.3 | Test Expense Management Interface | UI |Chathurya |No |
 
 ### Performance Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 7.1 | Test High Availability & Data Updates | Performance | | |
+| FR 7.1 | Test High Availability & Data Updates | Performance |Dinesh |No |
 
 ### Security Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 8.1 | Test Data Encryption at Rest | Security | | |
-| FR 8.2 | Test Data Encryption in Transit | Security | | |
+| FR 8.1 | Test Data Encryption at Rest | Security |Nihitha |No |
+| FR 8.2 | Test Data Encryption in Transit | Security |Dinesh| No |
 
 ### Database Tests
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 |------------|----------------------|----------|--------------------|-----------|
-| FR 9.1 | Test Financial Data Storage | Database | | |
-| FR 9.2 | Test Financial Data Retrieval | Database | | |
-| FR 9.3 | Test Financial Data Deletion | Database | | |
+| FR 9.1 | Test Financial Data Storage | Database |Dinesh |No |
+| FR 9.2 | Test Financial Data Retrieval | Database |Chathurya |No |
+| FR 9.3 | Test Financial Data Deletion | Database |Kalyan |No |
 
