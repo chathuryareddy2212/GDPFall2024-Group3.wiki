@@ -95,84 +95,138 @@ For each functional requirement, the following will be created:
 - **Pass/Fail Criteria**:  
   - A unit test passes if the function/component returns the expected result for given inputs and edge cases.  
 
-### User Authentication
 
-| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
-|-------------|---------------------------------------------|-----------|--------------------|-----------|
-| FR 1.1      | System authenticates correct credentials     | Unit      |      Dinesh              |    yes       |
-| FR 1.2      | System rejects incorrect password           | Unit      |     Anil               |      yes     |
-| FR 2.1      | Test User Login UI Feedback                 | UI        |        Dinesh            |     yes      |
-| FR 3.2      | Test Multi-Factor Authentication (MFA)      | Unit      |         Chathurya          |   yes        |
-| FR 10.1     | Test User Update                            | Unit      |         Kalyan           |    yes       |
-| FR 10.2     | Test User Signout                           | Unit      |          Nihitha          |     yes      |
+# Test Cases for Bearcat Finance App
 
----
+## User Authentication
 
-### Budget Management
-
-| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
-|-------------|---------------------------------------------|-----------|--------------------|-----------|
-| FR 4.1      | Test Create Budget                          | Unit      |        Dinesh            |  yes         |
-| FR 4.2      | Test Fetch Budget                           | Unit      |          Kalyan          |     yes      |
-| FR 4.3      | Test Update Budget                          | Unit      |         Nihitha           |    yes       |
-| FR 4.4      | Test Delete Budget                          | Unit      |          Anil          |     yes      |
-
----
-
-### Expense Management
-
-| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
-|-------------|---------------------------------------------|-----------|--------------------|-----------|
-| FR 5.1      | Test Create Expense                         | Unit      |       Chathurya             |      yes     |
-| FR 5.2      | Test Fetch Expense                          | Unit      |        Anil            |     yes      |
-| FR 5.3      | Test Update Expense                         | Unit      |        Dinesh            |     yes      |
-| FR 5.4      | Test Delete Expense                         | Unit      |         Kalyan           |     yes      |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|-------------------------|
+| FR 1.1      | System authenticates correct credentials     | Unit      | Dinesh            | Yes       | 
+[User Authentication.xlsx](https://github.com/user-attachments/files/19376269/User.Authentication.xlsx)
+     
+| FR 1.2      | System rejects incorrect password           | Unit      | Anil              | Yes       | 
+[User Authentication.xlsx](https://github.com/user-attachments/files/19376273/User.Authentication.xlsx)
+     |
+| FR 2.1      | Test User Login UI Feedback                 | UI        | Dinesh            | Yes       | 
+[User Authentication.xlsx](https://github.com/user-attachments/files/19376274/User.Authentication.xlsx)
+    |
+| FR 3.2      | Test Multi-Factor Authentication (MFA)      | Unit      | Chathurya         | Yes       | 
+[User Authentication.xlsx](https://github.com/user-attachments/files/19376276/User.Authentication.xlsx)
+    |
+| FR 10.1     | Test User Update                            | Unit      | Kalyan            | Yes       | 
+[User Authentication.xlsx](https://github.com/user-attachments/files/19376279/User.Authentication.xlsx)
+     |
+| FR 10.2     | Test User Signout                           | Unit      | Nihitha           | Yes       | 
+[User Authentication.xlsx](https://github.com/user-attachments/files/19376280/User.Authentication.xlsx)
+    |
 
 ---
 
-### Savings Goals
+## Budget Management
 
-| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
-|-------------|---------------------------------------------|-----------|--------------------|-----------|
-| FR 6.1      | Test Create Savings Goal                    | Unit      |     Kalyan               |    yes       |
-| FR 6.2      | Test Fetch Savings Goal                     | Unit      |       Nihitha             |   yes        |
-| FR 6.3      | Test Update Savings Goal                    | Unit      |        Anil            |      yes     |
-| FR 6.4      | Test Delete Savings Goal                    | Unit      |        Dinesh            |    yes       |
-
----
-
-### Financial Data Updates
-
-| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed |
-|-------------|---------------------------------------------|-----------|--------------------|-----------|
-| FR 7.1      | Test Fetch Financial Data                   | Unit      |      Dinesh              |    yes       |
-| FR 7.2      | Test Update Financial Data                  | Unit      |       Kalyan             |       yes    |
-| FR 7.3      | Test Delete Financial Data                  | Unit      |       Chathurya             |     yes      |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|-------------------------|
+| FR 4.1      | Test Create Budget                          | Unit      | Dinesh            | Yes       | 
+[Budget Management.xlsx](https://github.com/user-attachments/files/19376284/Budget.Management.xlsx)
+   |
+| FR 4.2      | Test Fetch Budget                           | Unit      | Kalyan            | Yes       | 
+[Budget Management.xlsx](https://github.com/user-attachments/files/19376288/Budget.Management.xlsx)
+ |
+| FR 4.3      | Test Update Budget                          | Unit      | Nihitha           | Yes       | 
+[Budget Management.xlsx](https://github.com/user-attachments/files/19376289/Budget.Management.xlsx)
+  |
+| FR 4.4      | Test Delete Budget                          | Unit      | Anil              | Yes       | 
+[Budget Management.xlsx](https://github.com/user-attachments/files/19376290/Budget.Management.xlsx)
+  |
 
 ---
 
-### Real-Time Sync
+## Expense Management
 
-| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed |
-|-------------|---------------------------------------------|-------------|--------------------|-----------|
-| FR 8.1      | Test Real-Time Sync Across Devices          | Integration |         Dinesh           |      Yes     |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|-------------------------|
+| FR 5.1      | Test Create Expense                         | Unit      | Chathurya         | Yes       | 
+[Expense Management.xlsx](https://github.com/user-attachments/files/19376294/Expense.Management.xlsx)
+|
+| FR 5.2      | Test Fetch Expense                          | Unit      | Anil              | Yes       | 
+[Expense Management.xlsx](https://github.com/user-attachments/files/19376297/Expense.Management.xlsx)
+  |
+| FR 5.3      | Test Update Expense                         | Unit      | Dinesh            | Yes       | 
+[Expense Management.xlsx](https://github.com/user-attachments/files/19376298/Expense.Management.xlsx)
+ |
+| FR 5.4      | Test Delete Expense                         | Unit      | Kalyan            | Yes       | 
+[Expense Management.xlsx](https://github.com/user-attachments/files/19376303/Expense.Management.xlsx)
+  |
+
+---
+
+## Savings Goals
+
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|-------------------------|
+| FR 6.1      | Test Create Savings Goal                    | Unit      | Kalyan            | Yes       | 
+[Savings Goals.xlsx](https://github.com/user-attachments/files/19376307/Savings.Goals.xlsx)
+ |
+| FR 6.2      | Test Fetch Savings Goal                     | Unit      | Nihitha           | Yes       | 
+[Savings Goals.xlsx](https://github.com/user-attachments/files/19376308/Savings.Goals.xlsx)
+  |
+| FR 6.3      | Test Update Savings Goal                    | Unit      | Anil              | Yes       | 
+[Savings Goals.xlsx](https://github.com/user-attachments/files/19376311/Savings.Goals.xlsx)
+ |
+| FR 6.4      | Test Delete Savings Goal                    | Unit      | Dinesh            | Yes       | 
+[Savings Goals.xlsx](https://github.com/user-attachments/files/19376315/Savings.Goals.xlsx)
+ |
 
 ---
 
-### Reports
+## Financial Data Updates
 
-| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed |
-|-------------|---------------------------------------------|-------------|--------------------|-----------|
-| FR 9.1      | Test Monthly Report                         | Integration |     Kalyan               |   No        |
-| FR 9.2      | Test Weekly Report                          | Integration |      Nihitha              |     No      |
-| FR 9.3      | Test Yearly Report                          | Integration |        Dinesh            |      No     |
+| Requirement | Test Case Description                        | Test Type | Person Responsible | Completed | Test Case Sheet                 |
+|-------------|---------------------------------------------|-----------|--------------------|-----------|---------------------------------|
+| FR 7.1      | Test Fetch Financial Data                   | Unit      | Dinesh            | Yes       | 
+[Financial Data Updates.xlsx](https://github.com/user-attachments/files/19376319/Financial.Data.Updates.xlsx)
+   |
+| FR 7.2      | Test Update Financial Data                  | Unit      | Kalyan            | Yes       | 
+[Financial Data Updates.xlsx](https://github.com/user-attachments/files/19376323/Financial.Data.Updates.xlsx)
+  |
+| FR 7.3      | Test Delete Financial Data                  | Unit      | Chathurya         | Yes       | 
+[Financial Data Updates.xlsx](https://github.com/user-attachments/files/19376325/Financial.Data.Updates.xlsx)
+   |
+
+---
+
+## Real-Time Sync
+
+| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-------------|--------------------|-----------|-------------------------|
+| FR 8.1      | Test Real-Time Sync Across Devices          | Integration | Dinesh            | Yes       | 
+[Real-Time Sync.xlsx](https://github.com/user-attachments/files/19376329/Real-Time.Sync.xlsx)
+     |
 
 ---
 
-### High Availability
+## Reports
 
-| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed |
-|-------------|---------------------------------------------|-------------|--------------------|-----------|
-| FR 11.1     | Test System Availability During Failures    | Integration |        Chathurya   |    No   |
+| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-------------|--------------------|-----------|-------------------------|
+| FR 9.1      | Test Monthly Report                         | Integration | Kalyan            | No        | 
+[Reports.xlsx](https://github.com/user-attachments/files/19376341/Reports.xlsx)
+ |
+| FR 9.2      | Test Weekly Report                          | Integration | Nihitha           | No        | 
+[Reports.xlsx](https://github.com/user-attachments/files/19376344/Reports.xlsx)
+ |
+| FR 9.3      | Test Yearly Report                          | Integration | Dinesh            | No        | 
+[Reports.xlsx](https://github.com/user-attachments/files/19376346/Reports.xlsx)
+  |
 
 ---
+
+## High Availability
+
+| Requirement | Test Case Description                        | Test Type   | Person Responsible | Completed | Test Case Sheet         |
+|-------------|---------------------------------------------|-------------|--------------------|-----------|-------------------------|
+| FR 11.1     | Test System Availability During Failures    | Integration | Chathurya         | No        | 
+[High Availability.xlsx](https://github.com/user-attachments/files/19376347/High.Availability.xlsx)
+      |
+
