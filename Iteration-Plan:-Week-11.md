@@ -1,5 +1,5 @@
 # **Iteration Plan: Bearcat Finance App**  
-##**New Tasks for Current Iteration**  
+## New Tasks for Current Iteration 
 
 ### **Task Assignments**  
 
@@ -11,7 +11,7 @@
 | **Chathurya**   | Expenses testing           | Confirm that expense management functions correctly, including adding, editing, and categorizing expenses.  |
 | **Sri Nihitha** | Financial goals testing    | Ensure financial goals are correctly set, updated, and displayed in reports.  |
 
-### **Plan for Verification of Completion**  
+## Plan for Verification of Completion 
 - **UI Testing** – Verify frontend functionality and user interactions.  
 - **API Testing** – Validate API requests, responses, and data flow.  
 - **Database Verification** – Ensure correct data storage, retrieval, and consistency.  
