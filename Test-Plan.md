@@ -177,3 +177,7 @@ For each functional requirement, the following will be created:
 |------------|------------------------------------|-------------|--------------------|-----------|----------------|
 | FR 11.1    | Test System Availability During Failures | Integration | Chathurya         | No        | [High Availability.xlsx](https://github.com/user-attachments/files/19376347/High.Availability.xlsx) |
 
+## All Test Cases
+[TestCaseTemplate.xlsx](https://github.com/user-attachments/files/19392352/TestCaseTemplate.xlsx)
+
+
