@@ -1,7 +1,7 @@
-### **Iteration Plan: Bearcat Finance App**  
-**New Tasks for Current Iteration**  
+# **Iteration Plan: Bearcat Finance App**  
+##**New Tasks for Current Iteration**  
 
-#### **Task Assignments**  
+### **Task Assignments**  
 
 | **Student**      | **Task**                          | **Verification Method**  |
 |-----------------|--------------------------------|--------------------------|
