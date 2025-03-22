@@ -61,7 +61,7 @@
 3. If you forgot your password, tap **"Forgot Password?"** to reset it.  
 
 
-![WhatsApp Image 2025-03-21 at 3 32 50 PM (4)](https://github.com/user-attachments/assets/aacd401a-99d9-4053-be5c-690cc2d2c848)
+![WhatsApp Image 2025-03-21 at 3 32 50 PM (5)](https://github.com/user-attachments/assets/6b80de6a-dd99-46cb-ab7d-767571639f3b)
 
 
   
