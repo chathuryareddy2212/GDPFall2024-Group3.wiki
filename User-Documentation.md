@@ -60,7 +60,9 @@
 3. If you forgot your password, tap **"Forgot Password?"** to reset it.  
 
 ![Step 6: Logging In]
-![WhatsApp Image 2025-03-21 at 3 32 49 PM](https://github.com/user-attachments/assets/a679f274-bfe3-4f6a-b505-9fa71b218b25)
+![WhatsApp Image 2025-03-21 at 3 32 50 PM (4)](https://github.com/user-attachments/assets/aacd401a-99d9-4053-be5c-690cc2d2c848)
+
+
   
 
 ---
