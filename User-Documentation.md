@@ -1,4 +1,4 @@
-# Finance Management App User Guide  
+# Bearcat Finance Application User Guide 
  
 
 ## Step 1: Using the Welcome Screen  
