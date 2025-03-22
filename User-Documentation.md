@@ -49,7 +49,8 @@
 1. A pop-up confirms that the OTP was verified, and the **"OK"** button is available to proceed.  
 
 ![Step 5: OTP Verified]
-![WhatsApp Image 2025-03-21 at 3 32 48 PM (1)](https://github.com/user-attachments/assets/b7fc22b4-b76e-4094-9d5d-bf633eb464d9)
+![WhatsApp Image 2025-03-21 at 3 32 49 PM (1)](https://github.com/user-attachments/assets/de332ebe-0bdf-4bf3-8ff2-7b5aabf0a662)
+
   
 
 ---
