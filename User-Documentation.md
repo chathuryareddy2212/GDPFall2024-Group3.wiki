@@ -62,7 +62,7 @@ Bearcat Finance is a personal finance management application designed to help us
 
 ## Step 5: Successful OTP Verification
 1. A pop-up confirms that the OTP was verified.
-2. Tap the **"OK"** button to proceed.
+2. Tap the "OK" button to proceed.
 ![5](https://github.com/user-attachments/assets/a9e342ee-34e9-4759-b075-c0bc2bb657ab)
 
 
@@ -109,7 +109,7 @@ Bearcat Finance is a personal finance management application designed to help us
 
 ## Step 12: Adding a New Savings Goal
 1. Tap on **":"** to open the savings management screen.
-2. Enter the **goal name, saved amount, and total goal**.
+2. Enter the goal name, saved amount, and total goal.
 3. Tap **"Add Goal"** to save the goal.
 ![12](https://github.com/user-attachments/assets/34a56a33-96d4-4595-934b-786fc193b860)
 
@@ -139,7 +139,7 @@ Bearcat Finance is a personal finance management application designed to help us
 ## Step 16: Adding a New Budget
 1. Tap on **":"** on the budget screen to open the budget management interface.
 2. Select **"Add New Budget"** from the picker.
-3. Enter the **budget details**.
+3. Enter the budget details.
 4. Tap **"Add Budget"** to save it.
 ![16](https://github.com/user-attachments/assets/4eda554e-fc71-4953-b937-cb8ba4021f93)
 
@@ -147,7 +147,7 @@ Bearcat Finance is a personal finance management application designed to help us
 ## Step 17: Updating or Deleting a Budget
 1. Tap on **":"** on the budget screen to open the budget management interface.
 2. Select the **budget you want to edit**.
-3. Update the details and tap **"Update Budget"**.
+3. Update the details and tap "Update Budget".
 4. Tap **"Delete Budget"** to remove it.
 ![17](https://github.com/user-attachments/assets/4468e5f8-aaa9-42b9-9914-47c3559d25d8)
 
@@ -164,7 +164,7 @@ Bearcat Finance is a personal finance management application designed to help us
 ## Step 19: Adding an Expense
 1. Tap the **"+"** button on the home screen.
 2. Fill in:
-   - **Amount, category, description, transaction type, and date**.
+   - Amount, category, description, transaction type, and date.
 3. Tap **"Add Expense"** to save it.
 ![19](https://github.com/user-attachments/assets/a6f5685d-c3b4-4fc5-9f36-84900a2a69da)
 
@@ -236,10 +236,10 @@ Bearcat Finance is a personal finance management application designed to help us
 
 
 ## Step 30: Profile Management
-1. Tap **"Edit Profile"** to update personal details.
-2. Go to **"Settings"** to customize app preferences.
-3. Review **"Privacy Policy"** for data usage terms.
-4. Tap **"Logout"** to sign out securely.
+1. Tap "Edit Profile" to update personal details.
+2. Go to "Settings" to customize app preferences.
+3. Review "Privacy Policy" for data usage terms.
+4. Tap "Logout" to sign out securely.
 ![31](https://github.com/user-attachments/assets/97c3aab0-8910-4154-b9dc-07d92352b203)
 
 
