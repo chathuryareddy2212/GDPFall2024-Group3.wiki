@@ -40,7 +40,7 @@
 3. Tap the **"Verify OTP"** button to complete the authentication process.  
 
 ![Step 4: Enter OTP]
-![WhatsApp Image 2025-03-21 at 3 32 48 PM (2)](https://github.com/user-attachments/assets/79be50ff-109a-46fe-891f-d23159924717)
+![WhatsApp Image 2025-03-21 at 3 32 48 PM (2)](https://github.com/user-attachments/assets/9f9286e7-5d1c-486d-a635-437d42ea0633)
  
 
 ---
@@ -70,8 +70,9 @@
 2. Input the **One-Time Password (OTP)** sent to your email in the second field.  
 3. Tap the **"Verify OTP"** button to complete the authentication process.  
 
-![Step 7: 
-![WhatsApp Image 2025-03-21 at 3 32 52 PM (1)](https://github.com/user-attachments/assets/9f9286e7-5d1c-486d-a635-437d42ea0633)
+![Step 7: Two-Factor Authentication]
+![WhatsApp Image 2025-03-21 at 3 32 48 PM (3)](https://github.com/user-attachments/assets/36de2a2b-e6c9-428e-9b3a-c7948b463c4b)
+
  
 
 ---
