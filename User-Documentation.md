@@ -17,7 +17,9 @@
 2. Tap the **"Sign Up"** button to create your account.  
 3. If you already have an account, tap **"Login"** to sign in.  
 
-![Step 2: Creating an Account](https://github.com/user/repo-name/wiki/images/create-account.png)  
+![Step 2: Creating an Account]
+![WhatsApp Image 2025-03-21 at 3 32 47 PM (1)](https://github.com/user-attachments/assets/520e09ce-7f2c-4b26-a68b-5c34d28e8b4a)
+ 
 
 ---
 
@@ -26,7 +28,9 @@
 2. Confirm the pattern when prompted.  
 3. Tap **"OK"** on the success message to complete registration.  
 
-![Step 3: Two-Factor Authentication Setup](https://github.com/user/repo-name/wiki/images/setup-2fa.png)  
+![Step 3: Two-Factor Authentication Setup]
+![WhatsApp Image 2025-03-21 at 3 32 48 PM (2)](https://github.com/user-attachments/assets/01e3fb19-6cef-4d04-8cf5-40c69505ec80)
+ 
 
 ---
 
@@ -35,14 +39,18 @@
 2. Input the **One-Time Password (OTP)** sent to your email in the second field.  
 3. Tap the **"Verify OTP"** button to complete the authentication process.  
 
-![Step 4: Enter OTP](https://github.com/user/repo-name/wiki/images/enter-otp.png)  
+![Step 4: Enter OTP]
+![WhatsApp Image 2025-03-21 at 3 32 48 PM (2)](https://github.com/user-attachments/assets/79be50ff-109a-46fe-891f-d23159924717)
+ 
 
 ---
 
 ## Step 5: Successful OTP Verification  
 1. A pop-up confirms that the OTP was verified, and the **"OK"** button is available to proceed.  
 
-![Step 5: OTP Verified](https://github.com/user/repo-name/wiki/images/otp-verified.png)  
+![Step 5: OTP Verified]
+![WhatsApp Image 2025-03-21 at 3 32 48 PM (1)](https://github.com/user-attachments/assets/b7fc22b4-b76e-4094-9d5d-bf633eb464d9)
+  
 
 ---
 
@@ -51,7 +59,9 @@
 2. Tap the **"Login"** button to access your account.  
 3. If you forgot your password, tap **"Forgot Password?"** to reset it.  
 
-![Step 6: Logging In](https://github.com/user/repo-name/wiki/images/login.png)  
+![Step 6: Logging In]
+![WhatsApp Image 2025-03-21 at 3 32 49 PM](https://github.com/user-attachments/assets/a679f274-bfe3-4f6a-b505-9fa71b218b25)
+  
 
 ---
 
@@ -60,14 +70,18 @@
 2. Input the **One-Time Password (OTP)** sent to your email in the second field.  
 3. Tap the **"Verify OTP"** button to complete the authentication process.  
 
-![Step 7: Two-Factor Authentication](https://github.com/user/repo-name/wiki/images/verify-otp.png)  
+![Step 7: 
+![WhatsApp Image 2025-03-21 at 3 32 52 PM (1)](https://github.com/user-attachments/assets/9f9286e7-5d1c-486d-a635-437d42ea0633)
+ 
 
 ---
 
 ## Step 8: Successful OTP Verification  
 1. A pop-up confirms that the OTP was verified, and the **"OK"** button is available to proceed.  
 
-![Step 8: OTP Verified Pop-up](https://github.com/user/repo-name/wiki/images/otp-success.png)  
+![Step 8: OTP Verified Pop-up]
+![WhatsApp Image 2025-03-21 at 3 32 49 PM](https://github.com/user-attachments/assets/489f4fb2-bc2a-47c5-98bd-1907ff85543c)
+ 
 
 ---
 
@@ -76,7 +90,9 @@
 2. Verify your identity using the required authentication method.  
 3. Tap **"OK"** on the success message to complete the login.  
 
-![Step 9: Login with 2FA](https://github.com/user/repo-name/wiki/images/login-2fa.png)  
+![Step 9: Login with 2FA]
+![WhatsApp Image 2025-03-21 at 3 32 51 PM (1)](https://github.com/user-attachments/assets/1834fd18-2a10-4473-8aff-40cba1a12355)
+  
 
 ---
 
@@ -85,7 +101,9 @@
 2. Tap on the **"Saving Goal"** button to view or update your savings progress.  
 3. Use the available options to **set a target, add savings, or monitor progress**.  
 
-![Step 10: Savings Goal](https://github.com/user/repo-name/wiki/images/savings-goal.png)  
+![Step 10: Savings Goal]
+![WhatsApp Image 2025-03-21 at 8 30 28 PM](https://github.com/user-attachments/assets/d02ea8ab-c4f6-4a56-b6d0-d748df3271ce)
+  
 
 ---
 
@@ -94,7 +112,9 @@
 2. Review **total savings, the percentage completed, and individual goal details**.  
 3. Use the **home button** at the bottom to return to the main dashboard.  
 
-![Step 11: View Savings](https://github.com/user/repo-name/wiki/images/view-savings.png)  
+![Step 11: View Savings]
+![WhatsApp Image 2025-03-21 at 8 31 18 PM (2)](https://github.com/user-attachments/assets/21aa52ad-a2c1-4472-9046-8cca021fc4aa)
+  
 
 ---
 
@@ -104,7 +124,9 @@
 3. Tap the **close (X) button** to exit the expense list.  
 4. Select any expense entry to **view more details or edit**.  
 
-![Step 12: Manage Expenses](https://github.com/user/repo-name/wiki/images/manage-expenses.png)  
+![Step 12: Manage Expenses]
+![WhatsApp Image 2025-03-21 at 8 38 53 PM](https://github.com/user-attachments/assets/8a8d2c10-c081-4ac8-a64f-780b3d7e6fcd)
+  
 
 ---
 
@@ -113,7 +135,9 @@
 2. View your **current savings goals** along with progress percentages.  
 3. Tap the **trash icon** to delete a goal if needed.  
 
-![Step 13: Manage Savings Goals](https://github.com/user/repo-name/wiki/images/manage-goals.png)  
+![Step 13: Manage Savings Goals]
+![WhatsApp Image 2025-03-21 at 8 44 23 PM](https://github.com/user-attachments/assets/d6478b87-c810-49ef-9488-1b08eb90722b)
+ 
 
 ---
 
@@ -121,7 +145,9 @@
 1. Tap on **"Saving Goal"** to open the savings management screen.  
 2. Add a **new goal** by entering the **name, saved amount, and total goal**, then tap **"Add Goal"**.  
 
-![Step 14: Add a Savings Goal](https://github.com/user/repo-name/wiki/images/add-goal.png)  
+![Step 14: Add a Savings Goal]
+![WhatsApp Image 2025-03-21 at 8 45 58 PM](https://github.com/user-attachments/assets/485c8614-6133-4a71-bb60-d0b42bcddf2b)
+  
 
 ---
 
@@ -131,7 +157,9 @@
 3. Users can **track total expenses and income** while monitoring spending in different categories.  
 4. The **navigation bar** at the bottom allows access to different sections like **reports and user profile**.  
 
-![Step 15: Dashboard Overview](https://github.com/user/repo-name/wiki/images/dashboard.png)  
+![Step 15: Dashboard Overview]
+![WhatsApp Image 2025-03-21 at 8 46 58 PM](https://github.com/user-attachments/assets/5e981a8e-80e7-4ae0-8455-fc2fa7775738)
+ 
 
 ---
 
@@ -140,7 +168,9 @@
 2. Fill in the **amount, category, description, transaction type, and date**.  
 3. Tap **"Add Expense"** to save it.  
 
-![Step 16: Add Expense](https://github.com/user/repo-name/wiki/images/add-expense.png)  
+![Step 16: Add Expense]
+![WhatsApp Image 2025-03-21 at 8 47 15 PM](https://github.com/user-attachments/assets/4b43040d-b5db-45c0-8c9b-1e932c498d18)
+  
 
 ---
 
@@ -154,7 +184,9 @@
    - **Date**  
 3. Clicking **"Add Expense"** will save the transaction, updating the dashboard summary.  
 
-![Step 17: Expense Pop-up](https://github.com/user/repo-name/wiki/images/expense-popup.png)  
+![Step 17: Expense Pop-up]
+![WhatsApp Image 2025-03-21 at 8 47 27 PM](https://github.com/user-attachments/assets/b35d7dac-a78b-433d-8300-3cc438e05172)
+ 
 
 ---
 
