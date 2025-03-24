@@ -64,7 +64,8 @@ Bearcat Finance is a personal finance management application designed to help us
 ## Step 5: Successful OTP Verification
 1. A pop-up confirms that the OTP was verified.
 2. Tap the "OK" button to proceed.
-<img src="5/image.png" style="float: left; width: 300px;">
+![5](https://github.com/user-attachments/assets/444ed0a8-3dc2-4e6d-83f4-7fdb7c0ebb11)
+
 
 
 
