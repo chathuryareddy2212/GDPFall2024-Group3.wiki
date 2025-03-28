@@ -68,16 +68,19 @@ This document outlines the testing strategy for the Bearcat Finance application.
 
 ### Methods  
 
-#### Unit Testing  
-- Backend tests will be written using Testify and Ginkgo to test backend functions such as authentication, financial data updates, and user management.  
-- Frontend tests will use Jest and React Native Testing Library to test React Native components in isolation.  
+### Backend Testing (Node.js/Express)
+Backend tests will be written using **Jest** to test backend functions such as authentication, financial data updates, and user management.
+
+- **Jest**: A testing framework for unit testing backend functionality like authentication, API routes, and business logic.
+
+### Frontend Testing (React Native)
+Frontend tests will also use **Jest** along with **React Native Testing Library** to test React Native components in isolation.
+
+- **Jest**: A testing framework for unit testing React Native components.
 
 #### Integration Testing  
 - Ensure that changes made to financial data reflect in reports, budgets, and savings goals.  
 - Validate seamless transaction fetching and bank API integration.  
-
-#### Mocking and Stubbing  
-- Use **Testify mock** for mocking database calls or external services during backend testing.  
 
 ## Test Deliverables  
 
