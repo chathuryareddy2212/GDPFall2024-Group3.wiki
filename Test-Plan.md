@@ -60,11 +60,8 @@ This document outlines the testing strategy for the Bearcat Finance application.
 
 ### Tools  
 
-#### Backend Testing (Golang/Echo)  
-- **Testify**: Unit testing framework for backend functionality.  
-- **Ginkgo/Gomega**: BDD-style testing framework.  
-- **MySQL**: For interaction with the MySQL database.  
-
+#### Backend Testing 
+- **Jest**: Unit testing framework(for javascript)
 #### Frontend Testing (React Native)  
 - **Jest**: Unit testing framework for React Native components.  
 - **React Native Testing Library**: For testing React Native components and user interactions.  
