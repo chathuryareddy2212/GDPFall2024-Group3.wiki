@@ -2,7 +2,7 @@
 
 | Requirement | Test Case Description                    | Test Type     | Test Source     |
 |-------------|-------------------------------------------|----------------|------------------|
-| FR 1.1      | Test User Login                          | Unit Testing  | Testcase1.1     |
+| FR 1.1      | Test User Login                          | Unit Testing  | [Testcase1.1](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/bankDetail.test.js)    |
 | FR 1.2      | Test User Sign-up                        | Unit Testing  | Testcase1.2     |
 | FR 1.3      | Test Password Reset                      | Unit Testing  | Testcase1.3     |
 | FR 1.4      | Test Multi-Factor Authentication         | Unit Testing  | Testcase1.4     |
