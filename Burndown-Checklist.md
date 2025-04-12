@@ -1,4 +1,4 @@
-## ✅ Completed (Completely tested and working)
+## Completed (Completely tested and working)
 
 | Requirement | Test Case Description                    | Test Type     | Test Source     |
 |-------------|-------------------------------------------|----------------|------------------|
