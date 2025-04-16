@@ -22,7 +22,6 @@
 | FR 6.2      | Test Fetch Savings Goal                  | Unit Testing  | [Testcase6.2](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/savingGoals.test.js)   |
 | FR 6.3      | Test Update Savings Goal                 | Unit Testing  | [Testcase6.3](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/savingGoals.test.js)    |
 | FR 6.4      | Test Delete Savings Goal                 | Unit Testing  | [Testcase6.4](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/savingGoals.test.js)   |
-
 | FR 7.1      | Test Fetch Financial Data                | Unit Testing  | [Testcase7.1](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/finance.test.js)   |
 | FR 7.2      | Test Update Financial Data               | Unit Testing  | [Testcase7.2](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/finance.test.js)   |
 | FR 10.1     | Test User Update                         | Unit Testing  | [Testcase10.1](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/users.test.js)  |
