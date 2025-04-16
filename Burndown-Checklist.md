@@ -14,7 +14,6 @@
 | FR 2.4      | Test Categorize Expense                  | Unit Testing  | [Testcase2.4](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/expense.test.js)    |
 | FR 2.1      | Test Create Budget                       | Unit Testing  | [Testcase2.1](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/budgets.test.js)    |
 | FR 2.2      | Test Track Budget Usage                  | Unit Testing  | [Testcase2.2](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/budgets.test.js)     |
-| FR 4.1      | Test Create Budget                       | Unit Testing  | [Testcase4.1](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/budgets.test.js)    |
 | FR 10.3     | Test Adjust Budget                       | Unit Testing  | [Testcase10.3](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/budgets.test.js)   |
 | FR 4.2      | Test Fetch Budget                        | Unit Testing  | [Testcase4.2](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/budgets.test.js)    |
 | FR 4.4      | Test Delete Budget                       | Unit Testing  | [Testcase4.4](https://github.com/chathuryareddy2212/GDPFall2024-Group3/blob/main/code/BearcatFinance/__tests__/budgets.test.js)    |
